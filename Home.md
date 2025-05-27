@@ -1,1 +1,1 @@
-Bienvenido a la wiki de hitlist-libgdx!
+¡Bienvenido a la wiki de hitlist-libgdx!
