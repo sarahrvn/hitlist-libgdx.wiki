@@ -1,0 +1,1 @@
+[Propuesta del proyecto](https://github.com/sarahrvn/hitlist-libgdx/wiki/Propuesta-del-Proyecto)
